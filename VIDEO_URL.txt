@@ -1,1 +1,3 @@
-PASTE_YOUR_LOOM_OR_YOUTUBE_LINK_HERE
+https://drive.google.com/file/d/1XepnJC_m-AmxB5DMD56x6ogyFbQNDDD4/view?usp=sharing
+
+Walkthrough (3:43): 0:00 Intro · 0:09 Sign in · 0:23 Create/rename/format · 0:59 Persistence · 1:11 Import · 1:24 Share · 1:41 View-only · 1:59 Live updates · 2:15 Conflict handling · 2:38 Architecture · 2:52 Key decisions · 3:06 Deliberately cut · 3:18 How I used AI · 3:32 Next steps
