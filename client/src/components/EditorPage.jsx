@@ -118,7 +118,9 @@ function DocEditor({ initialDoc, onLostAccess }) {
     ],
     content: initialDoc.content,
     editable: initialDoc.role !== 'viewer',
-    onUpdate: () => markDirty(),
+    // Read-only editors can still change the doc locally (e.g. TipTap's TrailingNode appends a
+    // paragraph after a final list or quote on the first click), so only real edits count as dirty.
+    onUpdate: ({ editor: ed }) => { if (ed.isEditable) markDirty(); },
     editorProps: { attributes: { class: 'page-content', 'aria-label': 'Document body' } },
   });
   editorRef.current = editor;
