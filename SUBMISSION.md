@@ -1,7 +1,8 @@
 # Submission: Ajaia Docs
 
 - **Live URL:** <https://ajaia-docs-ib24.onrender.com> (free tier, so the first load after it has been idle can take 30–60 s)
-- **Walkthrough video:** see `VIDEO_URL.txt`
+- **Walkthrough video (3:43):** <https://drive.google.com/file/d/1XepnJC_m-AmxB5DMD56x6ogyFbQNDDD4/view?usp=sharing> (also in `VIDEO_URL.txt`)
+- **Source code:** <https://github.com/720ninad/ajaia-docs>
 - **Test accounts** (password `Ajaia@2026` for all; the login screen also has one-click buttons):
   - `priya.sharma@ajaia.dev`: Product Manager; owns the "Q1 2027 Product Roadmap", shared with Arjun (editor) and Kavya (viewer)
   - `arjun.mehta@ajaia.dev`: Engineering Lead; can edit the roadmap
