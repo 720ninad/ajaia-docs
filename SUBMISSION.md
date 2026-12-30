@@ -1,6 +1,6 @@
 # Submission: Ajaia Docs
 
-- **Live URL:** `PASTE_RENDER_URL_HERE` (free tier, so the first load after it has been idle can take 30–60 s)
+- **Live URL:** <https://ajaia-docs-ib24.onrender.com> (free tier, so the first load after it has been idle can take 30–60 s)
 - **Walkthrough video:** see `VIDEO_URL.txt`
 - **Test accounts** (password `Ajaia@2026` for all; the login screen also has one-click buttons):
   - `priya.sharma@ajaia.dev`: Product Manager; owns the "Q1 2027 Product Roadmap", shared with Arjun (editor) and Kavya (viewer)

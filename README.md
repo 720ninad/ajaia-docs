@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor inspired by Google Docs. You can create documents, format them as rich text, import files, and share documents with other users as viewers or editors. Documents are stored in Postgres.
 
-- **Live demo:** _see `SUBMISSION.md`_
+- **Live demo:** <https://ajaia-docs-ib24.onrender.com>
 - **Stack:** React 19 + Vite + TipTap 3 (client), Node 22 + Express 5 (API), PostgreSQL (`pg` in production, embedded [PGlite](https://pglite.dev) locally and in tests)
 
 ## Team accounts and sample data
